@@ -1,5 +1,5 @@
 // วาง URL ของ Web App จาก Google Apps Script ตรงนี้
-const SHEET_URL = "วาง_URL_WEB_APP_ที่นี่";
+const SHEET_URL = "https://script.google.com/macros/s/AKfycbwj7xsG6muaYsJ04ifk_4Rz6iEQn7hHom0QOYWsQUI3i4NeS4NSbCl32komfw4GcgR7/exec";
 document.getElementById("f").addEventListener("submit", async e => {
   e.preventDefault();
   const s = document.getElementById("status"), b = e.target.querySelector("button");
