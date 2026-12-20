@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ติดต่อ | วิทยาลัยเทคโนโลยีพณิชยการบ้านดุง</title>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;600&family=Sarabun:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
+<header><nav><a class="brand" href="index.html">ชื่อ-นามสกุลของคุณ</a><a href="index.html">หน้าแรก</a><a href="about.html">ประวัติ</a><a href="media.html">ภาพและวิดีโอ</a><a href="contact.html" class=on>ติดต่อ</a></nav></header>
+<main><h1 style="color:var(--navy)">ติดต่อ</h1><p>กรอกข้อมูลแล้วกดส่ง ข้อความจะถูกบันทึกลง Google Sheet</p><br>
+<form id="f"><div><label for="name">ชื่อ</label><input id="name" name="name" required></div>
+<div><label for="email">อีเมล</label><input id="email" name="email" type="email" required></div>
+<div><label for="message">ข้อความ</label><textarea id="message" name="message" rows="5" required></textarea></div>
+<button class="btn solid" type="submit">ส่งข้อความ</button><p id="status" role="status"></p></form></main>
+<script src="script.js"></script><footer>วิทยาลัยเทคโนโลยีพณิชยการบ้านดุง</footer></body></html>
